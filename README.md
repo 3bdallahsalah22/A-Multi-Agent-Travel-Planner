@@ -22,7 +22,7 @@ Terminal: `python -m uvicorn main:app --host 127.0.0.1 --port 8000`
 Open http://127.0.0.1:8000 and enter any company name. Demo data is explicitly fictional. API docs: http://127.0.0.1:8000/docs.
 
 ## 3. Live mode: required preflight before filming
-Get an org-scoped key from https://treg.to/ and an OpenAI API key. Put both in `.env`; never commit or display them. Set DEMO_MODE=false and restart backend. The REST method and auth are documented, but exact live tool contracts could not be retrieved in the creation environment and have not been tested. Inspect the public catalog endpoints before spending:
+Get an org-scoped key from https://treg.to/ and an GROQ API key. Put both in `.env`; never commit or display them. Set DEMO_MODE=false and restart backend. The REST method and auth are documented, but exact live tool contracts could not be retrieved in the creation environment and have not been tested. Inspect the public catalog endpoints before spending:
 
 - https://treg.to/catalog/endpoints/treg.web.search (POST JSON q (confirmed by API validation response))
 - https://treg.to/catalog/endpoints/treg.web.extract (expected POST url)
